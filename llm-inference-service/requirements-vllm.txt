@@ -1,0 +1,4 @@
+# GPU inference engine - Linux + NVIDIA GPU only (or WSL2 / Docker on Windows).
+# Pin an exact version in production and upgrade on purpose.
+-r requirements.txt
+vllm>=0.6.0

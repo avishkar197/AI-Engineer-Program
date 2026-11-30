@@ -1,0 +1,6 @@
+# Core API dependencies (install everywhere, including Windows)
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+pydantic>=2.7,<3.0
+pydantic-settings>=2.7
+prometheus-client>=0.20
